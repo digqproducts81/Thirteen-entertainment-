@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> </title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+<style>
+    /* Global Reset */
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family: 'Montserrat', sans-serif; background-color: #0a0a0a; color: #fff; line-height:1.6; }
+
+    /* Fixed Header */
+    header {
+        position: fixed; top:0; left:0; width:100%; height:80px; background: url('header.jpg') center/cover no-repeat; display:flex; align-items:center; justify-content:center; z-index:1000;
+    }
+    header h1 {
+        font-family: 'Great Vibes', cursive;
+        font-size: 2.5rem;
+        color: #ffd700;
+        text-shadow: 2px 2px 10px #000;
+    }
+
+    main { margin-top: 80px; }
+
+    /* Singer Section */
+    .singer-section {
+        text-align:center; padding:50px 20px;
+        background: linear-gradient(to bottom, #0a0a0a, #1a1a1a);
+    }
+    .singer-section img { max-width:80%; border-radius:20px; box-shadow: 0 0 20px rgba(255,255,255,0.2); margin-bottom:20px; }
+    .singer-section h2 { font-family: 'Great Vibes', cursive; font-size: 3rem; margin-bottom:10px; color:#ff8c00; }
+    .singer-section p { max-width:700px; margin:0 auto 20px; color:#ccc; font-size:1.1rem; }
+
+    /* Show Timings */
+    .showtimings { text-align:center; margin:40px 20px; }
+    .showtimings h3 { color:#ff6347; font-size:2rem; margin-bottom:20px; }
+    .showtimings table {
+        margin:0 auto;
+        border-collapse: collapse;
+        font-size:1rem;
+        width:80%;
+        max-width:700px;
+    }
+    .showtimings th, .showtimings td {
+        border: 1px solid #444;
+        padding:15px;
+        text-align:center;
+        color:#fff;
+    }
+    .showtimings th { background-color:#222; color:#ffd700; }
+
+    /* Booking Button */
+    .book-btn {
+        display:inline-block; margin:20px 0; padding:15px 30px; font-size:1.2rem; background: linear-gradient(90deg,#ff6347,#ff4500); color:#fff; text-decoration:none; border-radius:10px; box-shadow: 0 5px 15px rgba(0,0,0,0.4); transition:0.3s;
+    }
+    .book-btn:hover { transform: scale(1.05); }
+
+    /* Adopted By Section */
+    .adopted-by { padding:50px 20px; text-align:center; }
+    .adopted-by h3 { font-size:2rem; margin-bottom:30px; color:#ff6347; }
+    .adopted-grid {
+        display:grid;
+        grid-template-columns: repeat(auto-fit,minmax(150px,1fr));
+        gap:20px;
+        justify-items:center;
+        align-items:center;
+    }
+    .adopted-grid img {
+        width:150px; height:150px; object-fit:cover; border-radius:15px; box-shadow: 0 0 20px rgba(255,255,255,0.2);
+        transition:0.3s;
+    }
+    .adopted-grid img:hover { transform: scale(1.05); }
+
+    /* Footer */
+    footer { text-align:center; padding:30px; background:#111; font-size:0.9rem; color:#888; }
+</style>
+</head>
+<body>
+
+<header>
+    <h1> </h1>
+</header>
+
+<main>
+
+<section class="singer-section">
+    <img src="singer.jpg" alt="Singer Image">
+    <h2>Melodic Ghazals Live</h2>
+    <p>Experience soulful ghazals performed live by expert artists. Immerse in poetic melodies and classic tunes that stir the heart and soul. Perfect for intimate gatherings or grand events.</p>
+</section>
+
+<section class="showtimings">
+    <h3>Show Timings & Booking</h3>
+    <table>
+        <tr>
+            <th>Day</th>
+            <th>Duration</th>
+            <th>Price</th>
+        </tr>
+        <tr>
+            <td>Saturday</td>
+            <td>1.5 Hours</td>
+            <td>₹21,000 / Monthly</td>
+        </tr>
+        <tr>
+            <td>Sunday</td>
+            <td>1.5 Hours</td>
+            <td> Monthly</td>
+        </tr>
+    </table>
+    <a href="https://wa.me/919022851662" class="book-btn" target="_blank">Book Now on WhatsApp</a>
+</section>
+
+<section class="adopted-by">
+    <h3>Adopted By</h3>
+    <div class="adopted-grid">
+        <!-- Slots for images 1.jpg to 30.jpg -->
+        <img src="1.jpg" alt="Adopted Image 1">
+        <img src="2.jpg" alt="Adopted Image 2">
+        <img src="3.jpg" alt="Adopted Image 3">
+        <img src="4.jpg" alt="Adopted Image 4">
+        <img src="5.jpg" alt="Adopted Image 5">
+        <img src="6.jpg" alt="Adopted Image 6">
+        <img src="7.jpg" alt="Adopted Image 7">
+        <img src="8.jpg" alt="Adopted Image 8">
+        <img src="9.jpg" alt="Adopted Image 9">
+        <img src="10.jpg" alt="Adopted Image 10">
+        <img src="11.jpg" alt="Adopted Image 11">
+        <img src="12.jpg" alt="Adopted Image 12">
+        <img src="13.jpg" alt="Adopted Image 13">
+        <img src="14.jpg" alt="Adopted Image 14">
+        <img src="15.jpg" alt="Adopted Image 15">
+        <img src="16.jpg" alt="Adopted Image 16">
+        <img src="17.jpg" alt="Adopted Image 17">
+        <img src="18.jpg" alt="Adopted Image 18">
+        <img src="19.jpg" alt="Adopted Image 19">
+        <img src="20.jpg" alt="Adopted Image 20">
+        <img src="21.jpg" alt="Adopted Image 21">
+        <img src="22.jpg" alt="Adopted Image 22">
+        <img src="23.jpg" alt="Adopted Image 23">
+        <img src="24.jpg" alt="Adopted Image 24">
+        <img src="25.jpg" alt="Adopted Image 25">
+        <img src="26.jpg" alt="Adopted Image 26">
+        <img src="27.jpg" alt="Adopted Image 27">
+        <img src="28.jpg" alt="Adopted Image 28">
+        <img src="29.jpg" alt="Adopted Image 29">
+        <img src="30.jpg" alt="Adopted Image 30">
+    </div>
+</section>
+
+</main>
+
+<footer>
+    &copy; 2026 THIRTEEN ENTERTAINMENT GOA. All Rights Reserved.
+</footer>
+
+</body>
+</html>
